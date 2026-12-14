@@ -1,0 +1,11 @@
+evaluation:
+  task: classification
+  threshold: 0.5
+  classification_metrics: [auroc, auprc, mcc, balanced_accuracy, macro_f1]
+  regression_metrics: [rmse, mae, spearman, one_tier_accuracy]
+  robustness_metrics: [worst_group, group_gap]
+  counterfactual_metrics: [cfr, der, lss]
+  calibration:
+    enabled: true
+    n_bins: 10
+  output_dir: results/evaluation

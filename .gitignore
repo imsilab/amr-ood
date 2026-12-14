@@ -1,0 +1,8 @@
+# Large tables are distributed as a release asset (see README)
+data/merged_v6/raw/pairs.csv
+data/merged_v6/raw/isolates.csv
+data/merged_v6/processed/genome_features_processed.csv
+__pycache__/
+*.pyc
+results/
+.venv/

@@ -1,0 +1,25 @@
+splits:
+  seed: 42
+  train_frac: 0.7
+  val_frac: 0.15
+  strategies:
+    - pair_random
+    - cold_drug
+    - scaffold_cold
+    - local_edit_cold
+    - local_edit_cold_extended
+    - fp_cluster_cold
+  local_edit:
+    min_samples_per_token: 5
+    fallback_to_family: true
+    min_tanimoto: 0.4
+  fp_cluster:
+    n_clusters: null       # null = auto (n_drugs // 5)
+    use_umap: true         # falls back to raw FP if umap-learn not installed
+  phylogeny:
+    group_col: lineage
+    enabled: false
+  double_ood:
+    enabled: false
+  output_dir: data/splits
+  leakage_check: true

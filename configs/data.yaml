@@ -1,0 +1,12 @@
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  species_filter: null          # e.g. "Escherichia coli"
+  single_agent_only: true
+  duplicate_merge:
+    binary: majority            # majority vote; exact S/R ties are dropped
+    mic: median
+  genome_features:
+    format: wide                # wide | long
+    min_prevalence: 0.01
+    variance_filter: false

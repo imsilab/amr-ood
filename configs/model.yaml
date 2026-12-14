@@ -1,0 +1,17 @@
+model:
+  type: mlp_fusion              # baselines | mlp_fusion | graph_fusion
+  bacteria_encoder:
+    hidden_dims: [256, 128]
+    dropout: 0.3
+  drug_encoder:
+    type: fingerprint           # fingerprint | graph | identity
+    fingerprint:
+      radius: 2
+      n_bits: 2048
+    hidden_dims: [256, 128]
+    dropout: 0.3
+  fusion:
+    method: concat_product      # concat | product | concat_product
+    hidden_dims: [128, 64]
+    dropout: 0.3
+  task: classification          # classification | regression

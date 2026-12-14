@@ -1,0 +1,28 @@
+training:
+  seed: 42
+  epochs: 100
+  batch_size: 256
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  optimizer: adam
+  scheduler:
+    type: cosine                # cosine | step | none
+    warmup_epochs: 5
+  early_stopping:
+    patience: 15
+    mode: max
+    metric: auroc
+  loss:
+    type: erm                   # erm | class_balanced | group_dro | edit_aware | group_dro_edit_aware
+    class_weights: auto         # auto | null | [w0, w1]
+    group_dro:
+      eta: 0.1
+      group_by: scaffold_family # scaffold_family | coarse_edit_family | species_x_edit_family
+    edit_regularization:
+      lambda_same: 0.1
+      lambda_rank: 0.1
+      margin: 1.0
+      n_pairs_per_batch: 32
+  device: auto                  # auto | cpu | cuda
+  num_workers: 0
+  save_dir: results/checkpoints
