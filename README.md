@@ -7,6 +7,12 @@ harmonized corpus, the split definitions, and every piece of code needed to
 rebuild the corpus, run the experiment grid, and emit each number and figure
 the paper reports.
 
+**Project page:** <https://imsilab.github.io/amr-ood/>
+
+This is the IMSI Lab copy of the AAAI-27 release.  The original repository is
+<https://github.com/sbpark325/amr-ood>, and the data archive is attached to its
+v1.0 release (see *Getting the data* below).
+
 ## Layout
 
 ```
